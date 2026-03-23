@@ -5,16 +5,17 @@
     <title>Phone Book</title>
     <style>
         body { font-family: Arial; margin: 20px; background: #f0f0f0; }
-        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 5px; }
+        .container { max-width: 1000px; margin: auto; background: white; padding: 20px; border-radius: 5px; }
         table { width: 100%; border-collapse: collapse; }
-        th { background: #333; color: white; padding: 8px; text-align: left; }
-        td { padding: 8px; border-bottom: 1px solid #ddd; }
+        th, td { padding: 8px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #333; color: white; }
         .btn { padding: 5px 10px; text-decoration: none; border-radius: 3px; }
-        .btn-add { background: #28a745; color: white; padding: 10px; display: inline-block; margin-bottom: 15px; }
-        .btn-edit { background: #ffc107; color: black; }
-        .btn-delete { background: #dc3545; color: white; }
-        input[type=text] { width: 100%; padding: 8px; margin: 5px 0; border: 1px solid #ddd; border-radius: 3px; }
-        .nav-bar { margin: 15px 0; }
+        .btn-add { background: green; color: white; padding: 8px 15px; display: inline-block; margin: 10px 0; }
+        .btn-edit { background: orange; color: black; }
+        .btn-delete { background: red; color: white; }
+        input, textarea { width: 100%; padding: 5px; margin: 5px 0; border: 1px solid #ddd; }
+        .search { display: flex; gap: 10px; margin-bottom: 15px; }
+        .search input { width: 250px; }
     </style>
 </head>
 <body>

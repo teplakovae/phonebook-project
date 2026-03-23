@@ -1,24 +1,32 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h2>{{ 'Edit' if contact else 'New' }} Contact</h2>
+<h2>{% if contact %}Edit{% else %}New{% endif %} Contact</h2>
 
 <form method="POST">
     <div>
-        <label>Last Name:</label>
+        <label>Last Name *</label>
         <input type="text" name="last_name" value="{{ contact[2] if contact else '' }}" required>
     </div>
     <div>
-        <label>First Name:</label>
+        <label>First Name *</label>
         <input type="text" name="first_name" value="{{ contact[1] if contact else '' }}" required>
     </div>
     <div>
-        <label>Phone:</label>
-        <input type="text" name="phone" value="{{ contact[3] if contact else '' }}" required>
+        <label>Patronymic</label>
+        <input type="text" name="patronymic" value="{{ contact[3] if contact else '' }}">
     </div>
-    <div class="nav-bar">
+    <div>
+        <label>Phone *</label>
+        <input type="text" name="phone" value="{{ contact[4] if contact else '' }}" required>
+    </div>
+    <div>
+        <label>Note</label>
+        <textarea name="note" rows="3">{{ contact[5] if contact else '' }}</textarea>
+    </div>
+    <div>
         <button type="submit" class="btn btn-add">Save</button>
-        <a href="{{ url_for('index') }}" class="btn btn-delete">Cancel</a>
+        <a href="/" class="btn btn-delete">Cancel</a>
     </div>
 </form>
 {% endblock %}
